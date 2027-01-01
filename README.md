@@ -4,9 +4,13 @@
 
 Developed by the KUTech student team at Karabakh University for the TEKNOFEST 2026 Mining Technologies Competition and presented at Engineer of the Future 2026.
 
-![Jacket design sketch, front and back](images/jacket-design-v1.jpg)
+[**Watch the prototype video**](https://youtu.be/8UhpkIh1XY4) (2 minutes, in Turkish)
 
-> **Status:** design and prototype planning. The system has not been field tested or certified. Do not use it as real protective equipment.
+| Electronics on the bench | Inside the jacket |
+|---|---|
+| ![ESP32 with gas, pulse, temperature and motion sensors, fan and batteries](images/electronics.jpg) | ![Sensor and fan module fitted inside a high-visibility jacket](images/jacket-prototype.jpg) |
+
+> **Status:** working student prototype. It has not been field tested or certified. Do not use it as real protective equipment.
 
 ## The problem
 
@@ -24,7 +28,15 @@ flowchart LR
     B --> V[LM2596 buck converter] --> E
 ```
 
-The control logic is planned in three levels:
+### Live dashboard
+
+The control room view shows pulse, body temperature, methane, carbon monoxide, air quality, air temperature, humidity and pressure for each device, with a log of warnings. Gas values are raw sensor readings, not calibrated concentrations.
+
+![Web dashboard with live sensor cards and a warning log](images/dashboard.png)
+
+### Control logic
+
+The control logic is designed in three levels:
 
 | State | Trigger | Response |
 |---|---|---|
@@ -33,6 +45,10 @@ The control logic is planned in three levels:
 | Danger | Critical methane, low oxygen, or a fall without movement | Air pump at 100% power and an evacuation warning on the display |
 
 More detail: [hardware](docs/hardware.md) and [control logic](docs/control-logic.md).
+
+## Design
+
+![Jacket design sketch, front and back](images/jacket-design-v1.jpg)
 
 ## Prototype and target design
 
@@ -50,6 +66,7 @@ MQ sensors are suitable for a lab demo only. They are not safe or accurate enoug
 - Gas simulation, impact, battery and ergonomic tests still have to be done.
 - Weight, comfort and maintenance need measured data.
 - The concept also studies an automatic alertness stimulus for a worker who may lose consciousness. It needs toxicology, medical and legal review, so it is not part of the control logic documented here.
+- Pulse readings sometimes drop to 0 bpm and trigger false warnings. Sensor contact and filtering need work.
 
 ## Team
 
@@ -62,5 +79,5 @@ KUTech is a multidisciplinary team of six students with an academic advisor. It 
 ```
 docs/hardware.md        Components, wiring blocks and power
 docs/control-logic.md   Start-up, monitoring loop and danger protocol
-images/                 Jacket design sketch
+images/                 Prototype photos, dashboard and design sketch
 ```
