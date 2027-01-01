@@ -48,6 +48,29 @@ More detail: [hardware](docs/hardware.md) and [control logic](docs/control-logic
 
 ## Design
 
+### Sensor layout
+
+![Jacket prototype from the front and back with labelled sensors, display, air reservoir and fan](images/sensor-layout.png)
+
+The labels in the picture are mostly in Turkish. In English:
+
+| Position | Part | Purpose |
+|---|---|---|
+| Right cuff | MLX90614 | Body and ambient temperature |
+| Left cuff | MAX30102 | Pulse and SpO2 |
+| Left sleeve | OLED display | Information for the worker |
+| Chest pocket | Mask with activated carbon filter | Filtered breathing air |
+| Collar, front | Air outlets | Deliver air near the face |
+| Shoulders and upper back | MQ-4, MQ-7, MQ-135 | Methane, carbon monoxide and other harmful gases |
+| Upper back | MPU-6050 | Impact and fall detection |
+| Back | Air reservoir | Stores air for the mask |
+| Lower back | DHT22, BMP280 | Temperature, humidity and air pressure |
+| Below the reservoir | Fan | Moves the air |
+
+The ammonia capsule and its outlet belong to the alertness stimulus concept. That part is not validated and needs medical and legal review (see [open questions](#open-questions)).
+
+### First sketch
+
 ![Jacket design sketch, front and back](images/jacket-design-v1.jpg)
 
 ## Prototype and target design
@@ -65,7 +88,7 @@ MQ sensors are suitable for a lab demo only. They are not safe or accurate enoug
 
 - Gas simulation, impact, battery and ergonomic tests still have to be done.
 - Weight, comfort and maintenance need measured data.
-- The concept also studies an automatic alertness stimulus for a worker who may lose consciousness. It needs toxicology, medical and legal review, so it is not part of the control logic documented here.
+- The concept also studies an automatic alertness stimulus (ammonia) for a worker who may lose consciousness. It needs toxicology, medical and legal review, so it is not part of the control logic documented here.
 - Pulse readings sometimes drop to 0 bpm and trigger false warnings. Sensor contact and filtering need work.
 
 ## Team
@@ -79,5 +102,5 @@ KUTech is a multidisciplinary team of six students with an academic advisor. It 
 ```
 docs/hardware.md        Components, wiring blocks and power
 docs/control-logic.md   Start-up, monitoring loop and danger protocol
-images/                 Prototype photos, dashboard and design sketch
+images/                 Prototype photos, sensor layout, dashboard and design sketch
 ```
