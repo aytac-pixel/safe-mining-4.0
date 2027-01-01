@@ -73,6 +73,28 @@ The ammonia capsule and its outlet belong to the alertness stimulus concept. Tha
 
 ![Jacket design sketch, front and back](images/jacket-design-v1.jpg)
 
+### Fitting and use
+
+The modules attach to a standard work jacket with zippers, Velcro and snap fasteners, so a mine does not need to buy new jackets. The battery swaps through an XT60 connector. The design target is 9 to 10 hours per charge, which still has to be measured.
+
+Intended users are underground shift workers, safety specialists and control room operators.
+
+## Development
+
+We follow the V-model with iterative improvements. The plan has seven work packages:
+
+| Work package | Planned period (2026) |
+|---|---|
+| Literature review, needs analysis and FMEA | February |
+| System design: mechanics, electronics and software | March |
+| Prototyping: sensors, air pump, battery, display and jacket | April to mid-May |
+| ESP32 firmware, control algorithm and LoRaWAN | May to mid-June |
+| Testing: gas simulation, impact, energy use and field tests | Mid-June to mid-July |
+| Improvement of weight, comfort and energy use | Mid-July to 10 August |
+| Final documentation and presentation | August |
+
+These are planned dates. The tests that are still open are listed under [open questions](#open-questions).
+
 ## Prototype and target design
 
 | | Prototype | Target product |
@@ -102,5 +124,5 @@ KUTech is a multidisciplinary team of six students with an academic advisor. It 
 ```
 docs/hardware.md        Components, wiring blocks and power
 docs/control-logic.md   Start-up, monitoring loop and danger protocol
-images/                 Prototype photos, sensor layout, dashboard and design sketch
+images/                 Prototype photos, sensor layout, schematic, dashboard and design sketch
 ```

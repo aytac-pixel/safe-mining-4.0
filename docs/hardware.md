@@ -34,6 +34,22 @@ The wiring plan also uses an IRF520 MOSFET module to control the air pump motors
 
 **Motor output.** The MOSFET signal pin connects to a PWM pin, for example GPIO 27.
 
+## Simulation schematic
+
+![Simulation schematic with an ESP32, gas, motion, pulse, temperature and pressure sensors, a display, a fan and a power supply](../images/simulation-schematic.png)
+
+This schematic was made for simulation, so some parts differ from the prototype list above:
+
+| Function | Simulation | Prototype |
+|---|---|---|
+| Display | Nokia 5110 LCD | 0.96" OLED |
+| Temperature | LM35 | MLX90614 |
+| Pressure | BMP180 | BMP280 |
+| Pulse | Generic heart beat sensor | MAX30102 |
+| Supply | 9 V battery with LM317T | 18650 cells with LM2596 |
+
+Use the component list and the wiring blocks for a build, not this drawing.
+
 ## Battery
 
 The battery connects through a locking XT60 connector, so a worker can swap it at the end of a shift and vibration does not pull the cable out.
