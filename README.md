@@ -14,7 +14,7 @@ Developed by the KUTech student team at Karabakh University for the TEKNOFEST 20
 
 ## The problem
 
-Gas leaks, low oxygen, collapses and panic are major causes of death in underground mining. Many smart jackets measure and sound an alarm, but the worker still has to react alone. Our goal is to add an active response: filtered air under positive pressure.
+Gas leaks, low oxygen, collapses and panic are major causes of death in underground mining. Long exposure to dust also causes lung diseases such as pneumoconiosis and silicosis. Many smart jackets measure and sound an alarm, but the worker still has to react alone. Our goal is to add an active response: filtered air under positive pressure.
 
 ## How it works
 
@@ -113,6 +113,16 @@ MQ sensors are suitable for a lab demo only. They are not safe or accurate enoug
 - The concept also studies an automatic alertness stimulus (ammonia) for a worker who may lose consciousness. It needs toxicology, medical and legal review, so it is not part of the control logic documented here.
 - Pulse readings sometimes drop to 0 bpm and trigger false warnings. Sensor contact and filtering need work.
 
+## Conference paper
+
+**SafeMining 4.0: Smart Wearable Safety System for Underground Mines**
+Authors: Aytac Mirzəyeva, Səidə Həsənli, Orxan Güləhmədov (scientific advisor)
+Presented by Aytac Mirzəyeva at *Engineer of the Future* (EOF2026), the First Scientific and Technical Conference of Students, Karabakh University, 24 April 2026.
+
+<img src="images/eof2026-certificate.jpg" width="520" alt="EOF2026 certificate for Aytac Mirzəyeva for presenting the SafeMining 4.0 paper">
+
+The signatures are blurred on purpose.
+
 ## Team
 
 KUTech is a multidisciplinary team of six students with an academic advisor. It covers embedded software, electronics, data platforms and medical risk assessment.
@@ -124,5 +134,5 @@ KUTech is a multidisciplinary team of six students with an academic advisor. It 
 ```
 docs/hardware.md        Components, wiring blocks and power
 docs/control-logic.md   Start-up, monitoring loop and danger protocol
-images/                 Prototype photos, sensor layout, schematic, dashboard and design sketch
+images/                 Prototype photos, sensor layout, schematic, dashboard, design sketch and certificate
 ```
