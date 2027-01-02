@@ -116,8 +116,10 @@ MQ sensors are suitable for a lab demo only. They are not safe or accurate enoug
 ## Conference paper
 
 **SafeMining 4.0: Smart Wearable Safety System for Underground Mines**
-Authors: Aytac Mirzəyeva, Səidə Həsənli, Orxan Güləhmədov (scientific advisor)
-Presented by Aytac Mirzəyeva at *Engineer of the Future* (EOF2026), the First Scientific and Technical Conference of Students, Karabakh University, 24 April 2026.
+
+- **Authors:** Aytac Mirzəyeva, Səidə Həsənli, Orxan Güləhmədov (scientific advisor)
+- **Presented by:** Aytac Mirzəyeva
+- **Event:** *Engineer of the Future* (EOF2026), the First Scientific and Technical Conference of Students, Karabakh University, 24 April 2026.
 
 <img src="images/eof2026-certificate.jpg" width="520" alt="EOF2026 certificate for Aytac Mirzəyeva for presenting the SafeMining 4.0 paper">
 
