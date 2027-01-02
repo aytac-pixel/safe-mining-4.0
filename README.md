@@ -117,11 +117,11 @@ MQ sensors are suitable for a lab demo only. They are not safe or accurate enoug
 
 **SafeMining 4.0: Smart Wearable Safety System for Underground Mines**
 
-- **Authors:** Aytac Mirzəyeva, Səidə Həsənli, Orxan Güləhmədov (scientific advisor)
-- **Presented by:** Aytac Mirzəyeva
+- **Authors:** Aytaj Mirzayeva, Səidə Həsənli, Orxan Güləhmədov (scientific advisor)
+- **Presented by:** Aytaj Mirzayeva
 - **Event:** *Engineer of the Future* (EOF2026), the First Scientific and Technical Conference of Students, Karabakh University, 24 April 2026.
 
-<img src="images/eof2026-certificate.jpg" width="520" alt="EOF2026 certificate for Aytac Mirzəyeva for presenting the SafeMining 4.0 paper">
+<img src="images/eof2026-certificate.jpg" width="520" alt="EOF2026 certificate for Aytaj Mirzayeva for presenting the SafeMining 4.0 paper">
 
 The signatures are blurred on purpose.
 
@@ -129,7 +129,7 @@ The signatures are blurred on purpose.
 
 KUTech is a multidisciplinary team of six students with an academic advisor. It covers embedded software, electronics, data platforms and medical risk assessment.
 
-**Aytac Mirzəyeva**, team captain: project management, work package coordination and team communication.
+**Aytaj Mirzayeva**, team captain: project management, work package coordination and team communication.
 
 ## Contents
 
